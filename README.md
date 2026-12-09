@@ -6,6 +6,8 @@ Portafolio personal de una desarrolladora web en formación. Diseño negro y ver
 
 ## Proyectos
 
+- **Residencia**: gestión de alquileres estudiantiles con React, TypeScript, Supabase y Apps Script. [Demo pública independiente](https://nayelisantos19.github.io/residencia-demo/) · [Caso de estudio](https://nayelisantos19.github.io/residencia.html). El backend permanece privado; la demo usa datos ficticios y no envía correos.
+
 - [Ritmo](https://github.com/NayeliSantos19/ritmo-study-app): planificación semanal y enfoque. [Demo pública](https://nayelisantos19.github.io/ritmo-demo/).
 - [StudySpot](https://github.com/NayeliSantos19/studyspot): explorador de espacios de estudio universitarios. [Demo pública](https://nayelisantos19.github.io/studyspot-demo/).
 - [Bobinapp](https://github.com/NayeliSantos19/bobinapp): gestión de ganado bovino.
